@@ -32,7 +32,7 @@ Learn more: https://ericaicontrol.dev
 
 ## Eric AI Architecture
 
-![Eric AI Governance Architecture](assets/eric-governance-architecture.svg)
+![Eric AI Governance Architecture](eric-governance-architecture.svg)
 
 ---
 
