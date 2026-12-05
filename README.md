@@ -2,7 +2,7 @@
 
 **Senior Software Engineer | Founder & CTO, Eric AI**
 
-Building enterprise AI platforms, backend infrastructure, and governed AI workflows.
+Building enterprise AI governance infrastructure, agentic systems, and production backend platforms.
 
 📍 Denver, CO
 
@@ -12,82 +12,122 @@ Building enterprise AI platforms, backend infrastructure, and governed AI workfl
 
 # Eric AI
 
-## One Governance Layer. Every Workflow. Any Model.
+## One Governance Layer. Every Application. Any Model.
 
-Modern organizations rarely have a single AI application.
+Organizations are rapidly adopting AI agents, assistants, and automated applications. But as these systems gain access to enterprise tools, data, and services, organizations need a consistent way to govern what they are authorized to do.
 
-They have customer-facing assistants, internal copilots, document workflows, automation services, and AI-powered business applications that evolve independently. As AI adoption grows, governance often becomes fragmented across applications, teams, providers, and policies.
+**Eric AI is an enterprise AI governance and controlled-execution platform that provides a centralized control plane for governing how AI applications and agents access enterprise capabilities, tools, systems, and resources.**
 
-Eric is an enterprise AI platform that centralizes workflow execution, governance, policy enforcement, and provider abstraction for organizations building production AI systems.
+Rather than replacing existing agents, models, frameworks, or infrastructure, Eric operates as a shared governance layer between AI applications and the capabilities they use.
 
-Organizations define workflows once and govern execution consistently across applications, teams, and AI providers. Applications invoke workflows through Eric, where authorization, policy enforcement, validation, provider routing, PII protection, and audit logging are applied before requests reach an AI model.
+Eric evaluates governed execution requests against organizational and departmental policies, enforcing authorization boundaries before an operation can proceed.
 
-Learn more:
+Authorized operations execute through controlled integrations, including Model Context Protocol (MCP) servers. Unauthorized requests are denied. Governance decisions and execution activity are recorded to provide an auditable record of how AI interacts with enterprise resources.
 
-https://ericaicontrol.dev
+**Bring your own agents. Keep your existing AI stack. Govern access to your enterprise resources through Eric.**
 
----
-
-# Platform Capabilities
-
-- Enterprise AI workflow governance
-- Policy enforcement & authorization
-- Provider abstraction
-- Workflow execution
-- Multi-provider AI architecture
-- Audit logging & observability
-- BYOK (Bring Your Own Key)
-- AI execution infrastructure
+Learn more: https://ericaicontrol.dev
 
 ---
 
-# Execution Flow
+# Platform Architecture & Capabilities
 
-![Description](eric_ai_execution_flow.svg)
-
-Applications invoke governed workflows. Eric applies authorization, policy enforcement, validation, provider routing, and audit logging before execution reaches an AI provider.
+- Enterprise AI governance and controlled execution
+- Runtime authorization and policy enforcement
+- Organizational and departmental policy management
+- Agent identity and authorization context
+- Capability registry and management
+- Governed tool and resource access
+- Model Context Protocol (MCP) integrations
+- Controlled execution boundaries
+- Execution auditing and governance evidence
+- Multi-tenant architecture
 
 ---
 
-# Current Technical Focus
+# Governance Execution Model
 
-### Artificial Intelligence
+Applications and agents request access to capabilities through Eric.
 
-- Enterprise AI Platforms
-- AI Governance
-- MCP
-- Agentic AI
-- RAG
-- AI Evaluation
-- Tool Calling
+Eric evaluates the request using the applicable organizational context, agent identity, and authorization policies.
 
-### Backend Engineering
+Authorized operations proceed through controlled integrations. Unauthorized operations are denied. Decisions and execution outcomes are recorded for auditability.
+
+---
+
+# Engineering & Technical Focus
+
+### AI Governance & Agentic Systems
+
+- Enterprise AI Governance
+- Runtime Authorization
+- Policy Enforcement
+- Agent Identity
+- Capability-Based Architecture
+- Model Context Protocol (MCP)
+- AI Agents
+- Governed Tool Execution
+
+### AI Engineering
 
 - Python
 - FastAPI
+- LangGraph
+- LangChain
+- Retrieval-Augmented Generation (RAG)
+- Embeddings and Vector Search
+- Function Calling and Tool Calling
+- Structured Outputs
+- LLM Integration and Evaluation
+
+### Backend & Data Engineering
+
+- PostgreSQL
+- SQLAlchemy
+- Alembic
+- pgvector
+- Pydantic
+- REST APIs
+- Asynchronous Python
+
+### Cloud & Infrastructure
+
+- Google Cloud Platform
+- Google Cloud Run
+- Docker
+- Docker Compose
+- GitHub Actions
+- CI/CD
+- Automated Testing
+
+### Additional Engineering Experience
+
 - TypeScript
 - Node.js
-- REST APIs
-- Redis
-
-### Cloud
-
-- Google Cloud
+- Swift
+- Kotlin
+- SwiftUI
+- Jetpack Compose
 - Firebase
-- Firestore
-- Cloud Functions
-- Docker
 
 ---
 
 # Engineering Philosophy
 
-I enjoy designing backend platforms where correctness, governance, observability, and long-term maintainability matter as much as raw performance.
+I enjoy designing backend platforms where correctness, security boundaries, governance, observability, and long-term maintainability matter as much as functionality and performance.
 
-My focus is building enterprise AI systems that remain predictable, auditable, provider-independent, and operationally reliable as organizations scale.
+My approach is grounded in understanding how systems work, how their components interact, and where responsibilities and enforcement boundaries belong.
+
+My current focus is building production-oriented AI systems and infrastructure that make agentic applications more predictable, governable, auditable, and reliable as organizations scale.
 
 ---
 
-# Public Repositories
+# Current Work
 
-Upcoming repositories will demonstrate production AI engineering patterns using Python, FastAPI, MCP, Redis, Docker, RAG, and AI evaluation.
+**Eric AI**
+
+Developing an enterprise AI governance control plane focused on runtime authorization, policy enforcement, capability management, and governed execution through MCP integrations.
+
+**AI Investigation Platform**
+
+Building an AI engineering showcase demonstrating agentic workflows, retrieval-augmented generation, tool integration, and modern Python backend architecture.
