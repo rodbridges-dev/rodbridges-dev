@@ -79,6 +79,9 @@ Authorized operations proceed through controlled integrations. Unauthorized oper
 - Function Calling and Tool Calling
 - Structured Outputs
 - LLM Integration and Evaluation
+- OpenAI
+- Anthropic Claude
+- Google Gemini
 
 ### Backend & Data Engineering
 
