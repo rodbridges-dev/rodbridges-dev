@@ -30,6 +30,12 @@ Learn more: https://ericaicontrol.dev
 
 ---
 
+## Eric AI Architecture
+
+![Eric AI Governance Architecture](assets/eric-governance-architecture.svg)
+
+---
+
 # Platform Architecture & Capabilities
 
 - Enterprise AI governance and controlled execution
