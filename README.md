@@ -34,6 +34,8 @@ Learn more: https://ericaicontrol.dev
 
 ![Eric AI Governance Architecture](eric-governance-architecture.svg)
 
+*Conceptual architecture illustrating Eric's governance boundary and controlled execution model. Specific integrations and capabilities depend on deployment and implementation.*
+
 ---
 
 # Platform Architecture & Capabilities
