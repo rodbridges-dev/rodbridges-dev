@@ -6,7 +6,7 @@ Senior software engineer building AI agents and backends. Denver, CO.
 
 An AI agent that checks a vendor's security report against a company's requirements and shows the evidence for each finding.
 
-- **[Try it live](https://rodbridges.web.app)**
+- **[Try it live](https://rodbridges.com)**
 - **[See the code](https://github.com/rodbridges-dev/vendor-security-agent)**
 
 Built with Python, FastAPI, LangGraph, OpenAI, PostgreSQL with pgvector, MCP and Google Cloud Run.
