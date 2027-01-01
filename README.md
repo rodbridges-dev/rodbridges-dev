@@ -1,144 +1,24 @@
 # Rod Bridges
 
-**Senior Software Engineer | Founder & CTO, Eric AI**
+Senior software engineer building AI agents and backends. Denver, CO.
 
-Building enterprise AI governance infrastructure, agentic systems, and production backend platforms.
+## Vendor security agent
 
-📍 Denver, CO
+An AI agent that checks a vendor's security report against a company's requirements and shows the evidence for each finding.
 
-🌐 https://ericaicontrol.dev
+- **[Try it live](https://rodbridges.web.app)**
+- **[See the code](https://github.com/rodbridges-dev/vendor-security-agent)**
 
----
+Built with Python, FastAPI, LangGraph, OpenAI, PostgreSQL with pgvector, MCP and Google Cloud Run.
 
-# Eric AI
+## Eric AI
 
-## One Governance Layer. Every Application. Any Model.
+A startup I run with a partner. Eric AI controls which tools an AI agent can use. It checks each request, allows or denies it, and keeps a record. The agent above makes all its tool calls through it.
 
-Organizations are rapidly adopting AI agents, assistants, and automated applications. But as these systems gain access to enterprise tools, data, and services, organizations need a consistent way to govern what they are authorized to do.
+[ericaicontrol.dev](https://ericaicontrol.dev)
 
-**Eric AI is an enterprise AI governance and controlled-execution platform that provides a centralized control plane for governing how AI applications and agents access enterprise capabilities, tools, systems, and resources.**
+## Background
 
-Rather than replacing existing agents, models, frameworks, or infrastructure, Eric operates as a shared governance layer between AI applications and the capabilities they use.
+I spent about 20 years in mobile development, including Swift, SwiftUI, Kotlin and Jetpack Compose. Now I build AI agents and the backends behind them.
 
-Eric evaluates governed execution requests against organizational and departmental policies, enforcing authorization boundaries before an operation can proceed.
-
-Authorized operations execute through controlled integrations, including Model Context Protocol (MCP) servers. Unauthorized requests are denied. Governance decisions and execution activity are recorded to provide an auditable record of how AI interacts with enterprise resources.
-
-**Bring your own agents. Keep your existing AI stack. Govern access to your enterprise resources through Eric.**
-
-Learn more: https://ericaicontrol.dev
-
----
-
-## Eric AI Architecture
-
-![Eric AI Governance Architecture](eric-governance-architecture.svg)
-
-*Conceptual architecture illustrating Eric's governance boundary and controlled execution model. Specific integrations and capabilities depend on deployment and implementation.*
-
----
-
-# Platform Architecture & Capabilities
-
-- Enterprise AI governance and controlled execution
-- Runtime authorization and policy enforcement
-- Organizational and departmental policy management
-- Agent identity and authorization context
-- Capability registry and management
-- Governed tool and resource access
-- Model Context Protocol (MCP) integrations
-- Controlled execution boundaries
-- Execution auditing and governance evidence
-- Multi-tenant architecture
-
----
-
-# Governance Execution Model
-
-Applications and agents request access to capabilities through Eric.
-
-Eric evaluates the request using the applicable organizational context, agent identity, and authorization policies.
-
-Authorized operations proceed through controlled integrations. Unauthorized operations are denied. Decisions and execution outcomes are recorded for auditability.
-
----
-
-# Engineering & Technical Focus
-
-### AI Governance & Agentic Systems
-
-- Enterprise AI Governance
-- Runtime Authorization
-- Policy Enforcement
-- Agent Identity
-- Capability-Based Architecture
-- Model Context Protocol (MCP)
-- AI Agents
-- Governed Tool Execution
-
-### AI Engineering
-
-- Python
-- FastAPI
-- LangGraph
-- LangChain
-- Retrieval-Augmented Generation (RAG)
-- Embeddings and Vector Search
-- Function Calling and Tool Calling
-- Structured Outputs
-- LLM Integration and Evaluation
-- OpenAI
-- Anthropic Claude
-- Google Gemini
-
-### Backend & Data Engineering
-
-- PostgreSQL
-- SQLAlchemy
-- Alembic
-- pgvector
-- Pydantic
-- REST APIs
-- Asynchronous Python
-
-### Cloud & Infrastructure
-
-- Google Cloud Platform
-- Google Cloud Run
-- Docker
-- Docker Compose
-- GitHub Actions
-- CI/CD
-- Automated Testing
-
-### Additional Engineering Experience
-
-- TypeScript
-- Node.js
-- Swift
-- Kotlin
-- SwiftUI
-- Jetpack Compose
-- Firebase
-
----
-
-# Engineering Philosophy
-
-I enjoy designing backend platforms where correctness, security boundaries, governance, observability, and long-term maintainability matter as much as functionality and performance.
-
-My approach is grounded in understanding how systems work, how their components interact, and where responsibilities and enforcement boundaries belong.
-
-My current focus is building production-oriented AI systems and infrastructure that make agentic applications more predictable, governable, auditable, and reliable as organizations scale.
-
----
-
-# Current Work
-
-**Eric AI**
-
-Developing an enterprise AI governance control plane focused on runtime authorization, policy enforcement, capability management, and governed execution through MCP integrations.
-
-**AI Investigation Platform**
-
-Building an AI engineering showcase demonstrating agentic workflows, retrieval-augmented generation, tool integration, and modern Python backend architecture.
+[LinkedIn](https://www.linkedin.com/in/rod-bridges-nyc/)
